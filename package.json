@@ -1,0 +1,24 @@
+{
+"name": "digisign"
+  "version": "1.0.0",
+  "description": "Desktop app for digital signatures and fingerprints with API integration",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "electron": "^latest",
+    "axios": "^1.6.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.example.digitalsignature",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
